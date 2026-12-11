@@ -18,7 +18,8 @@ DB_PATH = "devflow_history.db"
 app = FastAPI(title=APP_NAME, description="Static code analysis and development workspace", version="2.0.0")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=["http://localhost:5173",
+    "https://devflow-ai-1-7ufn.onrender.com"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
