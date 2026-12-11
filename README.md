@@ -1,4 +1,4 @@
-# DEVFLOW AI 2.0 – Intelligent Development Workspace
+# DEVFLOW AI  – Intelligent Development Workspace
 
 DEVFLOW AI is a web-based development assistant designed to help developers understand, analyze, review, test, and improve their code through a collection of developer-focused tools.
 
@@ -155,4 +155,33 @@ Project Repository: [DEVFLOW AI 2.0](https://github.com/Harshitha0007/DEVFLOW-AI
 
 ---
 
-*DEVFLOW AI 2.0 – Making software development more understandable, organized, and accessible.*
+*DEVFLOW AI – Making software development more understandable, organized, and accessible.*
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Developer / User] --> B[React Frontend]
+    B --> C[FastAPI Backend]
+    C --> D[Code Analysis]
+    C --> E[AI Code Review]
+    C --> F[Security Scanner]
+    C --> G[Test Generator]
+    C --> H[Complexity Analyzer]
+    C --> I[Code Explainer]
+    C --> J[Code Fix Assistant]
+    C --> K[Performance Analyzer]
+    C --> L[Code Comparison]
+    C --> M[GitHub Repository Viewer]
+    C --> N[SQLite Database]
+    N --> O[Activity History]
+    D --> P[Results Displayed in Frontend]
+    E --> P
+    F --> P
+    G --> P
+    H --> P
+    I --> P
+    J --> P
+    K --> P
+    L --> P
+    M --> P
